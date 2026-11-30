@@ -39,22 +39,51 @@ function round(c,x,y,w,h,r=7,fill='#fff',stroke=null){c.beginPath();c.roundRect(
 function cow(c,x,y,size=1,alpha=1){c.save();c.translate(x,y);c.scale(size,size);const f=Number($('front').value);c.rotate(f===1?-Math.PI/2:f===0?Math.PI/2:f===.625?-Math.PI/4:Math.PI/4);c.globalAlpha=alpha;round(c,-10,-24,22,48,10,'#c9d4cd','#779086');round(c,-8,-27,18,16,7,'#eff2e9','#779086');c.fillStyle='#71887b';c.beginPath();c.ellipse(-3,-4,6,10,-.5,0,7);c.fill();c.beginPath();c.ellipse(4,14,5,6,.5,0,7);c.fill();line(c,-10,-19,-16,-23,'#779086',3);line(c,11,-19,16,-23,'#779086',3);line(c,1,24,5,34,'#779086',2);c.restore();}
 function drone(c,x,y,color,retreat=false){c.save();c.translate(x,y);c.shadowColor='#1b3c3b22';c.shadowBlur=10;line(c,-13,-11,13,11,color,3);line(c,-13,11,13,-11,color,3);for(const [xx,yy] of [[-14,-12],[14,12],[-14,12],[14,-12]]){c.fillStyle='#fff';c.strokeStyle=color;c.lineWidth=2;c.beginPath();c.ellipse(xx,yy,10,7,0,0,Math.PI*2);c.fill();c.stroke();line(c,xx-6,yy,xx+6,yy,color,1);}round(c,-7,-8,14,16,4,color);c.fillStyle=color;c.beginPath();c.moveTo(retreat?-28:28,0);c.lineTo(retreat?-21:21,-4);c.lineTo(retreat?-21:21,4);c.fill();c.restore();}
 function active(run,t){return run.summary.scenario_onsets.some(on=>t>=on&&(run.disturbance.persistent||t<on+run.disturbance.duration));}
-function scene(){const [c,w,h]=fit($('scene'));const left=32,right=w-86,scale=(right-left)/5.4,px=d=>right-d*scale,xs=px(Math.sqrt(25-.25**2)),xe=px(Math.sqrt(.6**2-.25**2)),laneH=h/2;
+function companionMotion(run,t){
+  if(!run||!['neighbor','absence'].includes(run.disturbance.kind))return {progress:0,phase:'near'};
+  const ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);};
+  let returned=false;
+  for(const onset of run.summary.scenario_onsets){
+    if(t<onset)continue;
+    const duration=run.disturbance.duration,transition=Math.min(1.2,duration*.4),end=onset+duration;
+    if(t<end){const progress=ease((t-onset)/transition);return {progress,phase:progress<1?'leaving':'away'};}
+    if(t<end+1.2)return {progress:1-ease((t-end)/1.2),phase:'returning'};
+    returned=true;
+  }
+  return {progress:0,phase:returned?'returned':'near'};
+}
+function companions(c,run,t,right,y,w){
+  const motion=companionMotion(run,t),p=motion.progress,absent=run?.disturbance.kind==='absence';
+  const nearX=right+60,farX=absent?w+20:w-24,x=nearX+(farX-nearX)*p,spread=31+12*p;
+  c.save();c.beginPath();c.rect(right+35,y-75,w-right-35,150);c.clip();
+  for(const sign of [-1,1]){
+    const cy=y+sign*spread;
+    if(p>.02){line(c,nearX,y+sign*31,Math.min(w-10,x),cy,'#91b2a6',1,[3,4]);}
+    if(motion.phase==='leaving'||motion.phase==='returning'){
+      const dir=motion.phase==='leaving'?1:-1,ax=x-dir*22;
+      line(c,ax-dir*12,cy,ax,cy,'#568b79',1.5);
+      line(c,ax,cy,ax-dir*5,cy-4,'#568b79',1.5);line(c,ax,cy,ax-dir*5,cy+4,'#568b79',1.5);
+    }
+    cow(c,x,cy,.47,absent?Math.max(0,1-p*.8):.9);
+  }
+  c.restore();return motion;
+}
+function scene(){const [c,w,h]=fit($('scene'));const left=32,right=w-Math.min(155,w*.30),scale=(right-left)/5.4,px=d=>right-d*scale,xs=px(Math.sqrt(25-.25**2)),xe=px(Math.sqrt(.6**2-.25**2)),laneH=h/2;
   for(let i=0;i<2;i++){
     const run=result?.[i],r=run?row(run):null,y=laneH*i+laneH*.53;
     round(c,0,laneH*i+3,w,laneH-10,9,i===0?'#f0f7f4':'#faf5ec');
     text(c,i===0?'GROUPED ANIMAL':'SOLITARY ANIMAL',16,laneH*i+23,10,colors[i],'left',700);
     const state=r?.state||'OBSERVE',badge=state==='RETREAT'?`${state} · ${r.phase==='BRAKE'?'BRAKING':'WITHDRAWING'}`:state;
     text(c,badge,w-15,laneH*i+23,10,stateColors[state],'right',700);
-    if(r){let observation=r.calm?'Animal calm':'CALMNESS LOST';const on=active(run,r.time);if(on&&run.disturbance.kind==='sound')observation=`Sound +${run.disturbance.db} dB${run.disturbance.persistent?' · persistent':''}`;if(on&&i===0&&run.disturbance.kind==='neighbor')observation=`Companion distance ${2*settings.neighbor} m`;if(on&&i===0&&run.disturbance.kind==='absence')observation='Companions absent';text(c,observation,16,laneH*i+43,10,r.calm?'#617378':'#a44444');}
+    if(r){let observation=r.calm?'Animal calm':'CALMNESS LOST';const on=active(run,r.time);if(on&&run.disturbance.kind==='sound')observation=`Sound +${run.disturbance.db} dB${run.disturbance.persistent?' · persistent':''}`;if(i===0&&['neighbor','absence'].includes(run.disturbance.kind)){const m=companionMotion(run,time);const phase={near:'Companions nearby',leaving:'Companions moving away',away:run.disturbance.kind==='absence'?'Companions absent':'Companions farther away',returning:'Companions returning',returned:'Companions returned'}[m.phase];observation=phase+(run.disturbance.kind==='neighbor'?` · input ${on?2*settings.neighbor:settings.neighbor} m`:'');}text(c,observation,16,laneH*i+43,10,r.calm?'#617378':'#a44444');}
     c.fillStyle='#e1e8e1';c.fillRect(px(.34),y-28,.34*scale,56);
     line(c,xs,y+15,right,y+15,'#d2ded8',2,[4,5]);line(c,xe,y-40,xe,y+45,'#758f83',1.5,[3,3]);
     if(r){line(c,xs,y+15,px(r.rho),y+15,colors[i],3);drone(c,px(r.rho),y+15,colors[i],r.closing_speed<-.001);}else drone(c,xs,y+15,colors[i]);
-    cow(c,right+23,y+5,.8);if(i===0){const on=run?active(run,r.time):false,absent=on&&run.disturbance.kind==='absence',spread=on&&run.disturbance.kind==='neighbor'?48:30;if(!absent){cow(c,right+52,y-spread,.43,.75);cow(c,right+52,y+spread,.43,.75);}}
+    cow(c,right+23,y+5,.8);if(i===0)companions(c,run,time,right,y,w);
     text(c,'start',xs,y+56,9);text(c,'endpoint',xe,y+56,9,'#617378','center');
     if(r){text(c,`${r.d.toFixed(2)} m · ${r.closing_speed.toFixed(3)} m/s`,16,laneH*(i+1)-17,11,colors[i],'left',600);text(c,`C ${r.score.toFixed(3)} · G ${r.G.toFixed(2)}`,w-15,laneH*(i+1)-17,11,colors[i],'right');}
   }
-  text(c,'Top view. Animal symbols are enlarged.',w/2,h-1,8,'#7b8a87','center');
+  text(c,'Top view. Companion motion illustrates the imposed social input.',w/2,h-1,8,'#7b8a87','center');
 }
 function breakdown(){const [c,w,h]=fit($('breakdown'));const left=105,right=w-85,zero=left+(right-left)*.42,unit=(right-left)*.35;
   line(c,zero,12,zero,h-12,'#c6d2cc',1,[3,3]);
@@ -90,6 +119,7 @@ function metrics(){
 }
 function buildMilestones(){const names={approach_started:'Approach',retreat_requested:'Brake',retreat_withdraw:'Retreat',retreat_completed:'Retreat complete',hold_entered:'Hold',end:'End'};const list=[];
   for(let i=0;i<2;i++)for(const e of result[i].summary.events){if(!names[e.kind]||e.time>total)continue;const existing=list.find(x=>x.kind===e.kind&&Math.abs(x.time-e.time)<.05);if(existing)existing.label='Both: '+names[e.kind];else list.push({...e,label:(i?'Solitary: ':'Grouped: ')+names[e.kind]});}
+  if(['neighbor','absence'].includes(result[0].disturbance.kind))for(const on of result[0].summary.scenario_onsets){list.push({time:on,label:'Companions move away'});list.push({time:on+result[0].disturbance.duration,label:'Companions return'});}
   list.push({time:result[0].baseline.summary.completion_s,label:'Undisturbed complete'});list.sort((a,b)=>a.time-b.time);$('milestones').replaceChildren(...list.slice(0,16).map(e=>{const b=document.createElement('button');b.textContent=`${e.label} ${e.time.toFixed(1)}s`;b.onclick=()=>{time=e.time;playing=false;draw();};return b;}));
 }
 function explain(){const a=settings,g=result[0].summary,s=result[1].summary;let message;
