@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interactive Model Explorer | Peschel Research Group</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="#"><span class="brand-icon">✣</span> PESCHEL RESEARCH GROUP <small>UAV APPROACH MODEL</small></a><a href="https://github.com/peschelgroup/uav-livestock-comfort-framework" target="_blank" rel="noopener">Paper’s computational repository ↗</a></header>
+<main>
+<section class="intro"><div><p class="eyebrow">A COMFORT-BASED DECISION FRAMEWORK FOR AUTONOMOUS UAV APPROACH TO LIVESTOCK</p><h1>Interactive model explorer</h1><p>Choose a scenario and adjust the parameters to compare grouped and solitary animals. Use Play or drag the timeline to inspect the UAV’s motion, controller state, and Comfort Score.</p></div><div class="intro-note"><span class="live-dot"></span> GROUPED AND SOLITARY ANIMALS<p>Both simulations use the same flight settings. Changes to companion spacing apply to the grouped encounter.</p></div></section>
+<div class="workspace">
+<aside class="controls"><div class="panel-title"><h2>Simulation settings</h2><button id="reset" class="text-button">Reset all</button></div>
+<label class="field-label" for="scenario">Simulation scenario</label><select id="scenario"><option value="nominal">Undisturbed approach</option><option value="calm" selected>Temporary loss of calmness</option><option value="sound">Temporary sound increase</option><option value="neighbor">Increased companion distance</option><option value="absence">Temporary companion absence</option><option value="repeated_calm">Repeated loss of calmness</option></select>
+<div id="scenario-description" class="help-box"></div>
+<div class="presets"><button data-preset="calm">Calmness interruption</button><button data-preset="neighbor">Companion distance</button><button data-preset="sound">Sound increase</button></div>
+<div class="control"><label for="cap">Maximum approach rate <output id="cap-out"></output></label><input id="cap" type="range" min="0.03" max="0.3" step="0.01" value="0.1"></div>
+<label class="field-label" for="front">Approach direction</label><select id="front"><option value="1">Frontal</option><option value="0.625">Front quarter</option><option value="0.25">Rear quarter</option><option value="0">Rear</option></select>
+<div class="control"><label for="beta_g">Social coefficient (β_G) <output id="beta_g-out"></output></label><input id="beta_g" type="range" min="0" max="1" step="0.05" value="0.25"></div>
+<div class="control"><label for="ell_g">Social-distance scale (ℓ_G) <output id="ell_g-out"></output></label><input id="ell_g" type="range" min="1" max="10" step="0.5" value="5"></div>
+<details><summary>Additional parameters <span>+</span></summary>
+<div class="control"><label for="trigger">Trigger distance <output id="trigger-out"></output></label><input id="trigger" type="range" min="0.8" max="4" step="0.1" value="1"></div>
+<div class="control"><label for="duration">Interruption duration <output id="duration-out"></output></label><input id="duration" type="range" min="1" max="30" step="1" value="3"></div>
+<div class="control"><label for="db">Temporary sound increase <output id="db-out"></output></label><input id="db" type="range" min="0" max="20" step="1" value="12"></div>
+<div class="control"><label for="neighbor">Initial companion distance <output id="neighbor-out"></output></label><input id="neighbor" type="range" min="1" max="10" step="0.5" value="5"></div>
+<div class="control"><label for="kappa">Directional speed reduction (κ) <output id="kappa-out"></output></label><input id="kappa" type="range" min="0" max="0.5" step="0.05" value="0.2"></div>
+<div class="control"><label for="slow">Slowing distance <output id="slow-out"></output></label><input id="slow" type="range" min="0.1" max="1" step="0.05" value="0.25"></div>
+<div class="control"><label for="H">Handling tolerance (H) <output id="H-out"></output></label><input id="H" type="range" min="1" max="10" step="1" value="1"></div>
+<div class="control"><label for="beta_h">Handling weight <output id="beta_h-out"></output></label><input id="beta_h" type="range" min="0" max="0.1" step="0.01" value="0"></div>
+<label class="field-label" for="O">Animal enclosure</label><select id="O"><option value="0">Open setting (O = 0)</option><option value="1">Enclosed setting (O = 1)</option></select>
+<div class="control"><label for="beta_o">Enclosure coefficient <output id="beta_o-out"></output></label><input id="beta_o" type="range" min="-0.5" max="0.5" step="0.05" value="0"></div>
+<label class="field-label" for="K">Environmental clutter</label><select id="K"><option value="0">Uncluttered (K = 0)</option><option value="1">Cluttered (K = 1)</option></select>
+<div class="control"><label for="beta_k">Clutter coefficient <output id="beta_k-out"></output></label><input id="beta_k" type="range" min="-1" max="0" step="0.05" value="-1"></div>
+<p class="small">The endpoint stays at 0.60 m. Acceleration and braking stay at 0.20 m/s². Other settings use the paper’s baseline.</p>
+</details>
+<button id="run" class="primary" disabled>Loading model…</button><p id="status" role="status" aria-live="polite">Starting Python in your browser. First load may take a moment.</p>
+</aside>
+<section class="results" aria-label="Simulation results">
+<div class="panel scene-panel"><div class="panel-title"><div><p class="eyebrow">SIMULATED UAV MOTION</p><h2>UAV position and controller state</h2></div><span id="clock" class="clock">0.0 s</span></div><canvas id="scene" aria-label="Animated UAV approaches for grouped and solitary animals"></canvas>
+<div class="playback"><button id="play" disabled aria-label="Play animation">▶ Play</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Simulation time" disabled><select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="4" selected>4×</option><option value="10">10×</option></select></div>
+<div id="milestones" class="milestones"></div><div class="legend"><span><i style="background:var(--teal)"></i>Grouped</span><span><i style="border-top:3px dashed var(--gold);height:0"></i>Solitary</span><span class="legend-muted">Shaded chart bands: imposed interruption</span></div></div>
+<div id="metrics" class="metrics"></div>
+<div class="panel breakdown"><div class="panel-title"><div><p class="eyebrow">CURRENT TIME POINT</p><h2>Score contributions</h2></div></div><canvas id="breakdown" aria-label="Current signed contributions to the internal score for grouped and solitary encounters"></canvas><p id="live-values" class="small"></p></div>
+<div class="chart-grid"><div class="panel chart"><h3>Distance to animal <small>m</small></h3><canvas id="distance" aria-label="UAV-to-animal distance over time"></canvas></div><div class="panel chart"><h3>Comfort Score <small>0 to 1</small></h3><canvas id="score" aria-label="Comfort Score over time"></canvas></div></div>
+<div class="chart-grid"><div class="panel chart"><h3>Closing speed <small>m/s · negative is retreat</small></h3><canvas id="velocity" aria-label="Closing speed over time"></canvas></div><div class="panel chart"><h3>Adverse change <small>D · retreat threshold 0.08</small></h3><canvas id="adverse" aria-label="Adverse change and retreat threshold over time"></canvas></div></div>
+<div class="panel insight"><div><p class="eyebrow">SCENARIO EXPLANATION</p><p id="insight">Choose a scenario to view its results.</p></div><button id="download" disabled>Download run data ↓</button></div>
+<details class="panel explanation"><summary>Equations and controller behavior <span>+</span></summary><div class="equations"><p><b>Approach</b><br><code>v = v_max (1 − κ f_front) min(1, e / l_slow)</code><br>e is the nonnegative remaining distance to the endpoint. It controls slowing. Direction adjusts the planned rate.</p><p><b>Sound and context</b><br><code>s_C = w₀ − w_S p_S + w_B B</code><br><code>B = β_H H + β_O O + β_K K − β_G G</code><br>The Comfort Score is the logistic transform of s_C.</p><p><b>Social change</b><br><code>G = clip((d_NN − d_NN,0) / ℓ_G, 0, 1)</code><br>G stays zero for an animal initially alone. Confirmed loss of all companions after a grouped start gives G = 1.</p><p><b>Retreat</b><br>The controller sums adverse acoustic and context changes against its fixed encounter reference. D reaching 0.08 or loss of calmness requests braking and retreat. Once conditions recover, it can retry.</p></div></details>
+</section></div>
+<footer><p>A computational companion to <i>A Comfort-Based Decision Framework for Autonomous UAV Approach to Livestock</i>, Graff &amp; Peschel.</p><p>Runs the paper’s Python controller locally in your browser with prescribed animal observations.</p><a href="controller.py">Controller source</a> · <a href="https://github.com/peschelgroup/uav-livestock-comfort-framework">Computational package ↗</a></footer>
+</main><script src="app.js"></script></body></html>
