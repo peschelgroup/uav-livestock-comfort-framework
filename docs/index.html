@@ -1,19 +1,24 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interactive Model Explorer | Peschel Research Group</title><link rel="stylesheet" href="style.css?v=2"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interactive Model Explorer | Peschel Research Group</title><link rel="stylesheet" href="style.css?v=4"></head>
 <body>
 <header><a class="brand" href="#"><span class="brand-icon">✣</span> PESCHEL RESEARCH GROUP <small>UAV APPROACH MODEL</small></a><a href="https://github.com/peschelgroup/uav-livestock-comfort-framework" target="_blank" rel="noopener">Paper’s computational repository ↗</a></header>
 <main>
-<section class="intro"><div><p class="eyebrow">A COMFORT-BASED DECISION FRAMEWORK FOR AUTONOMOUS UAV APPROACH TO LIVESTOCK</p><h1>Interactive Model Explorer</h1><p>Choose an outcome example or scenario and adjust the parameters. Compare each approach with an undisturbed run. Press Play or drag the timeline to inspect motion, controller state, and Comfort Score.</p></div><div class="intro-note"><span class="live-dot"></span> GROUPED AND SOLITARY ANIMALS<p>Both simulations use the same flight settings. Changes to companion spacing apply to the grouped encounter.</p></div></section>
+<section class="intro"><div><p class="eyebrow">A COMFORT-BASED DECISION FRAMEWORK FOR AUTONOMOUS UAV APPROACH TO LIVESTOCK</p><h1>Interactive Model Explorer</h1><p>Start with a social-context comparison to see how grouped and solitary encounters differ, or choose a controller outcome example. Press Play or drag the timeline to inspect motion, controller state, and Comfort Score.</p></div><div class="intro-note"><span class="live-dot"></span> GROUPED AND SOLITARY ANIMALS<p>Both simulations use the same flight settings. Changes to companion spacing apply to the grouped encounter.</p></div></section>
 <div class="workspace">
 <aside class="controls"><div class="panel-title"><h2>Simulation settings</h2><button id="reset" class="text-button">Reset all</button></div>
-<label class="field-label">Outcome examples</label>
-<div class="outcome-presets" aria-label="Outcome examples">
+<label class="field-label">Compare grouped and solitary animals</label>
+<div class="outcome-presets social-presets" aria-label="Social-context comparisons">
+<button data-preset="neighbor" aria-pressed="true"><b>Companion distance increases</b><span>Compare the grouped response with an animal that starts alone</span></button>
+<button data-preset="absence"><b>Companions leave temporarily</b><span>See how loss of companions affects the grouped encounter</span></button>
+</div>
+<label class="field-label">Controller outcome examples</label>
+<div class="outcome-presets controller-presets" aria-label="Outcome examples">
 <button data-preset="low_sound"><b>Continue approaching</b><span>Small, temporary sound increase</span></button>
-<button data-preset="calm" aria-pressed="true"><b>Retreat and retry</b><span>Temporary loss of calmness</span></button>
+<button data-preset="calm"><b>Retreat and retry</b><span>Temporary loss of calmness</span></button>
 <button data-preset="persistent_sound"><b>Retreat and wait</b><span>Sound increase remains present</span></button>
 <button data-preset="repeated_calm"><b>End after retries</b><span>Calmness lost on every attempt</span></button>
 </div>
-<label class="field-label" for="scenario">Scenario</label><select id="scenario"><option value="low_sound">Small sound increase</option><option value="calm" selected>Temporary loss of calmness</option><option value="persistent_sound">Persistent sound increase</option><option value="repeated_calm">Repeated loss of calmness</option><option value="nominal">Undisturbed approach</option><option value="sound">Temporary sound increase</option><option value="neighbor">Increased companion distance</option><option value="absence">Temporary companion absence</option></select>
+<label class="field-label" for="scenario">Scenario</label><select id="scenario"><option value="low_sound">Small sound increase</option><option value="calm">Temporary loss of calmness</option><option value="persistent_sound">Persistent sound increase</option><option value="repeated_calm">Repeated loss of calmness</option><option value="nominal">Undisturbed approach</option><option value="sound">Temporary sound increase</option><option value="neighbor" selected>Increased companion distance</option><option value="absence">Temporary companion absence</option></select>
 <div id="scenario-description" class="help-box"></div>
 <div class="control"><label for="cap">Maximum approach rate <output id="cap-out"></output></label><input id="cap" type="range" min="0.03" max="0.3" step="0.01" value="0.1"></div>
 <label class="field-label" for="front">Approach direction</label><select id="front"><option value="1">Frontal</option><option value="0.625">Front quarter</option><option value="0.25">Rear quarter</option><option value="0">Rear</option></select>
@@ -37,6 +42,7 @@
 <button id="run" class="primary" disabled>Loading model…</button><p id="status" role="status" aria-live="polite">Starting Python in your browser. First load may take a moment.</p>
 </aside>
 <section class="results" aria-label="Simulation results">
+<p id="comparison-note" class="comparison-note"></p>
 <div id="outcome-summary" class="outcome-summary" aria-live="polite"></div>
 <div class="panel scene-panel"><div class="panel-title"><div><p class="eyebrow">SIMULATED UAV MOTION</p><h2>UAV position and controller state</h2></div><span id="clock" class="clock">0.0 s</span></div><canvas id="scene" aria-label="Animated UAV approaches for grouped and solitary animals"></canvas>
 <div class="playback"><button id="play" disabled aria-label="Play animation">▶ Play</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Simulation time" disabled><select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="4" selected>4×</option><option value="10">10×</option></select></div>
@@ -50,4 +56,4 @@
 <details class="panel explanation"><summary>Equations and controller behavior <span>+</span></summary><div class="equations"><p><b>Approach</b><br><code>v = v_max (1 − κ f_front) min(1, e / l_slow)</code><br>e is the nonnegative remaining distance to the endpoint. It controls slowing. Direction adjusts the planned rate.</p><p><b>Sound and context</b><br><code>s_C = w₀ − w_S p_S + w_B B</code><br><code>B = β_H H + β_O O + β_K K − β_G G</code><br>The Comfort Score is the logistic transform of s_C.</p><p><b>Social change</b><br><code>G = clip((d_NN − d_NN,0) / ℓ_G, 0, 1)</code><br>G stays zero for an animal initially alone. Confirmed loss of all companions after a grouped start gives G = 1.</p><p><b>Retreat</b><br>The controller sums adverse acoustic and context changes against its fixed encounter reference. D reaching 0.08 or loss of calmness requests braking and retreat. Once conditions recover, it can retry.</p></div></details>
 </section></div>
 <footer><p>A computational companion to <i>A Comfort-Based Decision Framework for Autonomous UAV Approach to Livestock</i>, Graff &amp; Peschel.</p><p>Runs the paper’s Python controller locally in your browser with prescribed animal observations.</p><a href="controller.py">Controller source</a> · <a href="https://github.com/peschelgroup/uav-livestock-comfort-framework">Computational package ↗</a></footer>
-</main><script src="app.js?v=3"></script></body></html>
+</main><script src="app.js?v=4"></script></body></html>
