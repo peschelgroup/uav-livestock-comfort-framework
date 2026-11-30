@@ -1,5 +1,9 @@
 # Computational supplement
 
+## [Open the interactive model explorer →](https://peschelgroup.github.io/uav-livestock-comfort-framework/)
+
+Compare grouped and solitary encounters, adjust model inputs, and watch the UAV approach, retreat, and retry. The explorer runs in your browser with no installation.
+
 This package accompanies *A Comfort-Based Decision Framework for Autonomous UAV Approach to Livestock* by Lainey M. Graff and Joshua M. Peschel.
 
 The model uses a 0.60 m approach endpoint, distance-based speed regulation, an acoustic contribution estimated from separation, a position-based downwash boundary, and a context contribution combining handling tolerance, enclosure, clutter, and changes in companion distance. The controller simulates braking, outward retreat, observation, and retry along the approach corridor. Both initially grouped and confirmed solitary animals are included. The baseline uses a five-meter companion-separation scale and coefficient of 0.25. G is zero for an unchanged grouped encounter or an animal that starts alone. An increase in neighbor distance produces a negative context contribution. Confirmed loss of all companions after a grouped start gives G=1.
