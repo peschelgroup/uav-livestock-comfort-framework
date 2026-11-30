@@ -41,21 +41,20 @@ function drone(c,x,y,color,retreat=false){c.save();c.translate(x,y);c.shadowColo
 function active(run,t){return run.summary.scenario_onsets.some(on=>t>=on&&(run.disturbance.persistent||t<on+run.disturbance.duration));}
 function scene(){const [c,w,h]=fit($('scene'));const left=32,right=w-86,scale=(right-left)/5.4,px=d=>right-d*scale,xs=px(Math.sqrt(25-.25**2)),xe=px(Math.sqrt(.6**2-.25**2)),laneH=h/2;
   for(let i=0;i<2;i++){
-    const run=result?.[i],r=run?row(run):null,br=run?row(run.baseline):null,y=laneH*i+laneH*.53;
+    const run=result?.[i],r=run?row(run):null,y=laneH*i+laneH*.53;
     round(c,0,laneH*i+3,w,laneH-10,9,i===0?'#f0f7f4':'#faf5ec');
     text(c,i===0?'GROUPED ANIMAL':'SOLITARY ANIMAL',16,laneH*i+23,10,colors[i],'left',700);
     const state=r?.state||'OBSERVE',badge=state==='RETREAT'?`${state} · ${r.phase==='BRAKE'?'BRAKING':'WITHDRAWING'}`:state;
     text(c,badge,w-15,laneH*i+23,10,stateColors[state],'right',700);
     if(r){let observation=r.calm?'Animal calm':'CALMNESS LOST';const on=active(run,r.time);if(on&&run.disturbance.kind==='sound')observation=`Sound +${run.disturbance.db} dB${run.disturbance.persistent?' · persistent':''}`;if(on&&i===0&&run.disturbance.kind==='neighbor')observation=`Companion distance ${2*settings.neighbor} m`;if(on&&i===0&&run.disturbance.kind==='absence')observation='Companions absent';text(c,observation,16,laneH*i+43,10,r.calm?'#617378':'#a44444');}
     c.fillStyle='#e1e8e1';c.fillRect(px(.34),y-28,.34*scale,56);
-    line(c,xs,y-16,right,y-16,'#a5b3ab',1,[3,4]);line(c,xs,y+15,right,y+15,'#d2ded8',2,[4,5]);line(c,xe,y-40,xe,y+45,'#758f83',1.5,[3,3]);
-    if(br){c.save();c.globalAlpha=.6;drone(c,px(br.rho),y-16,'#778780',false);c.restore();}
+    line(c,xs,y+15,right,y+15,'#d2ded8',2,[4,5]);line(c,xe,y-40,xe,y+45,'#758f83',1.5,[3,3]);
     if(r){line(c,xs,y+15,px(r.rho),y+15,colors[i],3);drone(c,px(r.rho),y+15,colors[i],r.closing_speed<-.001);}else drone(c,xs,y+15,colors[i]);
     cow(c,right+23,y+5,.8);if(i===0){const on=run?active(run,r.time):false,absent=on&&run.disturbance.kind==='absence',spread=on&&run.disturbance.kind==='neighbor'?48:30;if(!absent){cow(c,right+52,y-spread,.43,.75);cow(c,right+52,y+spread,.43,.75);}}
     text(c,'start',xs,y+56,9);text(c,'endpoint',xe,y+56,9,'#617378','center');
     if(r){text(c,`${r.d.toFixed(2)} m · ${r.closing_speed.toFixed(3)} m/s`,16,laneH*(i+1)-17,11,colors[i],'left',600);text(c,`C ${r.score.toFixed(3)} · G ${r.G.toFixed(2)}`,w-15,laneH*(i+1)-17,11,colors[i],'right');}
   }
-  text(c,'Top view. Gray UAV: undisturbed comparison. Animal symbols are enlarged.',w/2,h-1,8,'#7b8a87','center');
+  text(c,'Top view. Animal symbols are enlarged.',w/2,h-1,8,'#7b8a87','center');
 }
 function breakdown(){const [c,w,h]=fit($('breakdown'));const left=105,right=w-85,zero=left+(right-left)*.42,unit=(right-left)*.35;
   line(c,zero,12,zero,h-12,'#c6d2cc',1,[3,3]);
