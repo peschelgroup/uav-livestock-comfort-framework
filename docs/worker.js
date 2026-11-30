@@ -2,7 +2,7 @@ import {loadPyodide} from 'https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodid
 let ready=(async()=>{
   const py=await loadPyodide();
   for(const name of ['controller.py','runner.py']){
-    const response=await fetch(new URL(name,import.meta.url));
+    const response=await fetch(new URL(name+'?v=2',import.meta.url),{cache:'no-cache'});
     if(!response.ok)throw new Error(`Could not load ${name}`);
     py.FS.writeFile(name,await response.text());
   }
