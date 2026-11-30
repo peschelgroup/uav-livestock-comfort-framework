@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and identify the package version used."
+type: software
+title: "UAV-Livestock Comfort Framework: Computational Materials"
+version: "2.1.0-social-reference"
+date-released: 2026-11-29
+authors:
+  - family-names: Graff
+    given-names: Lainey M.
+  - family-names: Peschel
+    given-names: Joshua M.
+abstract: "Reproducible equations, approach-retreat-retry simulations, and paired grouped and solitary Monte Carlo results for the 0.60 m approach endpoint."

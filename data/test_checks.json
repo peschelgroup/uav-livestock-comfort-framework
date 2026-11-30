@@ -1,0 +1,5242 @@
+[
+  {
+    "check": "nominal_grouped_5_0 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_5_0 surface clearance",
+    "passed": true,
+    "details": "0.1951662283121156"
+  },
+  {
+    "check": "nominal_grouped_5_0 wake boundary",
+    "passed": true,
+    "details": "0.21016622831211557"
+  },
+  {
+    "check": "nominal_grouped_5_0 endpoint overshoot",
+    "passed": true,
+    "details": "0.0043036312775052155"
+  },
+  {
+    "check": "nominal_grouped_5_0 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005761671023706283, 0.0009644145804212608)"
+  },
+  {
+    "check": "T01 nominal_grouped_5_0 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_5_0.25 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_5_0.25 surface clearance",
+    "passed": true,
+    "details": "0.19519051726287573"
+  },
+  {
+    "check": "nominal_grouped_5_0.25 wake boundary",
+    "passed": true,
+    "details": "0.2101905172628757"
+  },
+  {
+    "check": "nominal_grouped_5_0.25 endpoint overshoot",
+    "passed": true,
+    "details": "0.004325744351496907"
+  },
+  {
+    "check": "nominal_grouped_5_0.25 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005439170782394198, 0.0009081563109858832)"
+  },
+  {
+    "check": "T01 nominal_grouped_5_0.25 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_5_0.625 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_5_0.625 surface clearance",
+    "passed": true,
+    "details": "0.19527923987785933"
+  },
+  {
+    "check": "nominal_grouped_5_0.625 wake boundary",
+    "passed": true,
+    "details": "0.2102792398778593"
+  },
+  {
+    "check": "nominal_grouped_5_0.625 endpoint overshoot",
+    "passed": true,
+    "details": "0.004406520349139353"
+  },
+  {
+    "check": "nominal_grouped_5_0.625 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005018282875891567, 0.0008348934293589108)"
+  },
+  {
+    "check": "T01 nominal_grouped_5_0.625 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_5_1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_5_1 surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "nominal_grouped_5_1 wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "nominal_grouped_5_1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "nominal_grouped_5_1 stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T01 nominal_grouped_5_1 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_0 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_0 surface clearance",
+    "passed": true,
+    "details": "0.19516622939886896"
+  },
+  {
+    "check": "nominal_grouped_20_0 wake boundary",
+    "passed": true,
+    "details": "0.21016622939886892"
+  },
+  {
+    "check": "nominal_grouped_20_0 endpoint overshoot",
+    "passed": true,
+    "details": "0.004303632266900226"
+  },
+  {
+    "check": "nominal_grouped_20_0 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005761672345864222, 0.0009644148045440764)"
+  },
+  {
+    "check": "T01 nominal_grouped_20_0 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_0.25 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_0.25 surface clearance",
+    "passed": true,
+    "details": "0.19517985572148355"
+  },
+  {
+    "check": "nominal_grouped_20_0.25 wake boundary",
+    "passed": true,
+    "details": "0.2101798557214835"
+  },
+  {
+    "check": "nominal_grouped_20_0.25 endpoint overshoot",
+    "passed": true,
+    "details": "0.004316037882259427"
+  },
+  {
+    "check": "nominal_grouped_20_0.25 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005426988105003971, 0.000906097685719696)"
+  },
+  {
+    "check": "T01 nominal_grouped_20_0.25 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_0.625 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_0.625 surface clearance",
+    "passed": true,
+    "details": "0.1953335846126778"
+  },
+  {
+    "check": "nominal_grouped_20_0.625 wake boundary",
+    "passed": true,
+    "details": "0.21033358461267776"
+  },
+  {
+    "check": "nominal_grouped_20_0.625 endpoint overshoot",
+    "passed": true,
+    "details": "0.00445599869025981"
+  },
+  {
+    "check": "nominal_grouped_20_0.625 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005074526885587849, 0.0008443573665594491)"
+  },
+  {
+    "check": "T01 nominal_grouped_20_0.625 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_grouped_20_1 surface clearance",
+    "passed": true,
+    "details": "0.19529983663444095"
+  },
+  {
+    "check": "nominal_grouped_20_1 wake boundary",
+    "passed": true,
+    "details": "0.2102998366344409"
+  },
+  {
+    "check": "nominal_grouped_20_1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425272634998589"
+  },
+  {
+    "check": "nominal_grouped_20_1 stopping bound 0",
+    "passed": true,
+    "details": "(0.0004532911997409128, 0.0007513788231653807)"
+  },
+  {
+    "check": "T01 nominal_grouped_20_1 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_0 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_0 surface clearance",
+    "passed": true,
+    "details": "0.1951662283121156"
+  },
+  {
+    "check": "nominal_solitary_5_0 wake boundary",
+    "passed": true,
+    "details": "0.21016622831211557"
+  },
+  {
+    "check": "nominal_solitary_5_0 endpoint overshoot",
+    "passed": true,
+    "details": "0.0043036312775052155"
+  },
+  {
+    "check": "nominal_solitary_5_0 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005761671023706283, 0.0009644145804212608)"
+  },
+  {
+    "check": "T01 nominal_solitary_5_0 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_0.25 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_0.25 surface clearance",
+    "passed": true,
+    "details": "0.19519051726287573"
+  },
+  {
+    "check": "nominal_solitary_5_0.25 wake boundary",
+    "passed": true,
+    "details": "0.2101905172628757"
+  },
+  {
+    "check": "nominal_solitary_5_0.25 endpoint overshoot",
+    "passed": true,
+    "details": "0.004325744351496907"
+  },
+  {
+    "check": "nominal_solitary_5_0.25 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005439170782394198, 0.0009081563109858832)"
+  },
+  {
+    "check": "T01 nominal_solitary_5_0.25 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_0.625 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_0.625 surface clearance",
+    "passed": true,
+    "details": "0.19527923987785933"
+  },
+  {
+    "check": "nominal_solitary_5_0.625 wake boundary",
+    "passed": true,
+    "details": "0.2102792398778593"
+  },
+  {
+    "check": "nominal_solitary_5_0.625 endpoint overshoot",
+    "passed": true,
+    "details": "0.004406520349139353"
+  },
+  {
+    "check": "nominal_solitary_5_0.625 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005018282875891567, 0.0008348934293589108)"
+  },
+  {
+    "check": "T01 nominal_solitary_5_0.625 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_5_1 surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "nominal_solitary_5_1 wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "nominal_solitary_5_1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "nominal_solitary_5_1 stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T01 nominal_solitary_5_1 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_0 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_0 surface clearance",
+    "passed": true,
+    "details": "0.19516622939886896"
+  },
+  {
+    "check": "nominal_solitary_20_0 wake boundary",
+    "passed": true,
+    "details": "0.21016622939886892"
+  },
+  {
+    "check": "nominal_solitary_20_0 endpoint overshoot",
+    "passed": true,
+    "details": "0.004303632266900226"
+  },
+  {
+    "check": "nominal_solitary_20_0 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005761672345864222, 0.0009644148045440764)"
+  },
+  {
+    "check": "T01 nominal_solitary_20_0 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_0.25 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_0.25 surface clearance",
+    "passed": true,
+    "details": "0.19517985572148355"
+  },
+  {
+    "check": "nominal_solitary_20_0.25 wake boundary",
+    "passed": true,
+    "details": "0.2101798557214835"
+  },
+  {
+    "check": "nominal_solitary_20_0.25 endpoint overshoot",
+    "passed": true,
+    "details": "0.004316037882259427"
+  },
+  {
+    "check": "nominal_solitary_20_0.25 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005426988105003971, 0.000906097685719696)"
+  },
+  {
+    "check": "T01 nominal_solitary_20_0.25 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_0.625 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_0.625 surface clearance",
+    "passed": true,
+    "details": "0.1953335846126778"
+  },
+  {
+    "check": "nominal_solitary_20_0.625 wake boundary",
+    "passed": true,
+    "details": "0.21033358461267776"
+  },
+  {
+    "check": "nominal_solitary_20_0.625 endpoint overshoot",
+    "passed": true,
+    "details": "0.00445599869025981"
+  },
+  {
+    "check": "nominal_solitary_20_0.625 stopping bound 0",
+    "passed": true,
+    "details": "(0.0005074526885587849, 0.0008443573665594491)"
+  },
+  {
+    "check": "T01 nominal_solitary_20_0.625 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "nominal_solitary_20_1 surface clearance",
+    "passed": true,
+    "details": "0.19529983663444095"
+  },
+  {
+    "check": "nominal_solitary_20_1 wake boundary",
+    "passed": true,
+    "details": "0.2102998366344409"
+  },
+  {
+    "check": "nominal_solitary_20_1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425272634998589"
+  },
+  {
+    "check": "nominal_solitary_20_1 stopping bound 0",
+    "passed": true,
+    "details": "(0.0004532911997409128, 0.0007513788231653807)"
+  },
+  {
+    "check": "T01 nominal_solitary_20_1 hold",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T01 matched social times",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T02 direction arrival ordering",
+    "passed": true,
+    "details": "[53.900000000000006, 56.6, 61.2, 66.7]"
+  },
+  {
+    "check": "T02 direction arrival ordering",
+    "passed": true,
+    "details": "[53.900000000000006, 56.6, 61.2, 66.7]"
+  },
+  {
+    "check": "T02 far-field cap",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T02 far-field cap",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T02 far-field cap",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T02 far-field cap",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_False_0.32 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_False_0.32 surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "wake_False_0.32 wake boundary",
+    "passed": true,
+    "details": "0.23029973576225665"
+  },
+  {
+    "check": "wake_False_0.32 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "wake_False_0.32 stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_False_0.34 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_False_0.34 surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "wake_False_0.34 wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "wake_False_0.34 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "wake_False_0.34 stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_False_0.55 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 rejection without motion",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_False_0.6 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 rejection without motion",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_True_0.32 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_True_0.32 surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "wake_True_0.32 wake boundary",
+    "passed": true,
+    "details": "0.23029973576225665"
+  },
+  {
+    "check": "wake_True_0.32 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "wake_True_0.32 stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_True_0.34 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_True_0.34 surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "wake_True_0.34 wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "wake_True_0.34 endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "wake_True_0.34 stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_True_0.55 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 rejection without motion",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "wake_True_0.6 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 endpoint admission",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T03 rejection without motion",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_grouped_6 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_grouped_6 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "sound_grouped_6 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "sound_grouped_6 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "sound_grouped_6 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "sound_grouped_6 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "sound_grouped_6 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T05 sound retreat/retry",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_grouped_12 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_grouped_12 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "sound_grouped_12 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "sound_grouped_12 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "sound_grouped_12 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "sound_grouped_12 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "sound_grouped_12 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T05 sound retreat/retry",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "calm_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "calm_grouped surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "calm_grouped wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "calm_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "calm_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "calm_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "calm_grouped stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T04 and T10 stop retreat retry",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T04 finite positive braking travel",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T10 observation stop reached",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T08 solitary no-neighbor accepted",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "unknown_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "unknown_grouped surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "unknown_grouped wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "unknown_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "unknown_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "unknown_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 unknown pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "detection_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "detection_grouped surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "detection_grouped wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "detection_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "detection_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "detection_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 detection pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "integrity_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "integrity_grouped surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "integrity_grouped wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "integrity_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "integrity_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "integrity_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 integrity pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "future_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "future_grouped surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "future_grouped wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "future_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "future_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "future_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 future pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "stale_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "stale_grouped surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "stale_grouped wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "stale_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "stale_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "stale_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 stale pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_invalid_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_invalid_grouped surface clearance",
+    "passed": true,
+    "details": "0.19538077295512157"
+  },
+  {
+    "check": "retreat_invalid_grouped wake boundary",
+    "passed": true,
+    "details": "0.21038077295512153"
+  },
+  {
+    "check": "retreat_invalid_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004498962148552499"
+  },
+  {
+    "check": "retreat_invalid_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "retreat_invalid_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.017000000000000015, 0.033000000000000015)"
+  },
+  {
+    "check": "retreat_invalid_grouped stopping bound 2",
+    "passed": true,
+    "details": "(0.0005252676307248016, 0.0008782831480887344)"
+  },
+  {
+    "check": "retreat_invalid_grouped stopping bound 3",
+    "passed": true,
+    "details": "(0.00046082568098138044, 0.0007639985453257849)"
+  },
+  {
+    "check": "T11 retreat pause retains commitment",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 no invalid outward command",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hold_interruption_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hold_interruption_grouped surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "hold_interruption_grouped wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "hold_interruption_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "hold_interruption_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "hold_interruption_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0005326369864686598, 0.0008907509307942737)"
+  },
+  {
+    "check": "hold_interruption_grouped stopping bound 2",
+    "passed": true,
+    "details": "(0.0004607017076587727, 0.0007637908642540935)"
+  },
+  {
+    "check": "T12 hold interrupted and repeated",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "early_clear_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "early_clear_grouped surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "early_clear_grouped wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "early_clear_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "early_clear_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "early_clear_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "early_clear_grouped stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T13 retreat finishes after early clear",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_grouped_2 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_grouped_2 surface clearance",
+    "passed": true,
+    "details": "0.19537702825865289"
+  },
+  {
+    "check": "observe_grouped_2 wake boundary",
+    "passed": true,
+    "details": "0.21037702825865284"
+  },
+  {
+    "check": "observe_grouped_2 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495552700618299"
+  },
+  {
+    "check": "observe_grouped_2 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "observe_grouped_2 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005461518827325484, 0.0009136275204703837)"
+  },
+  {
+    "check": "observe_grouped_2 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046047708724383796, 0.0007634145813368865)"
+  },
+  {
+    "check": "T14 observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_grouped_3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_grouped_3 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "observe_grouped_3 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "observe_grouped_3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "observe_grouped_3 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "observe_grouped_3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "observe_grouped_3 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T14 observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_grouped_5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_grouped_5 surface clearance",
+    "passed": true,
+    "details": "0.19537772139552578"
+  },
+  {
+    "check": "observe_grouped_5 wake boundary",
+    "passed": true,
+    "details": "0.21037772139552574"
+  },
+  {
+    "check": "observe_grouped_5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004496183783265106"
+  },
+  {
+    "check": "observe_grouped_5 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "observe_grouped_5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005420540718823474, 0.0009066886786931921)"
+  },
+  {
+    "check": "observe_grouped_5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0004605416113856453, 0.0007635226714455373)"
+  },
+  {
+    "check": "T14 observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T14 farther observation longer encounter",
+    "passed": true,
+    "details": "[98.60000000000001, 121.10000000000001, 166.10000000000002]"
+  },
+  {
+    "check": "already_far_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "already_far_grouped surface clearance",
+    "passed": true,
+    "details": "0.19529974839865027"
+  },
+  {
+    "check": "already_far_grouped wake boundary",
+    "passed": true,
+    "details": "0.21029974839865023"
+  },
+  {
+    "check": "already_far_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004425192300600456"
+  },
+  {
+    "check": "already_far_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.0321017337276146, 0.04812542618122449)"
+  },
+  {
+    "check": "already_far_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0004532829856034315, 0.0007513650673966771)"
+  },
+  {
+    "check": "T15 no inward move to observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_0 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_0 surface clearance",
+    "passed": true,
+    "details": "0.19528796098492263"
+  },
+  {
+    "check": "corridor_grouped_0 wake boundary",
+    "passed": true,
+    "details": "0.21028796098492258"
+  },
+  {
+    "check": "corridor_grouped_0 endpoint overshoot",
+    "passed": true,
+    "details": "0.004414460453209035"
+  },
+  {
+    "check": "corridor_grouped_0 stopping bound 0",
+    "passed": true,
+    "details": "(0.04741617363355466, 0.0679414477654317)"
+  },
+  {
+    "check": "corridor_grouped_0 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005436015895434743, 0.0009093087654070112)"
+  },
+  {
+    "check": "corridor_grouped_0 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005909768358811629, 0.0009895271002916448)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_0.25 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_0.25 surface clearance",
+    "passed": true,
+    "details": "0.1951927824015265"
+  },
+  {
+    "check": "corridor_grouped_0.25 wake boundary",
+    "passed": true,
+    "details": "0.21019278240152645"
+  },
+  {
+    "check": "corridor_grouped_0.25 endpoint overshoot",
+    "passed": true,
+    "details": "0.00432780658077736"
+  },
+  {
+    "check": "corridor_grouped_0.25 stopping bound 0",
+    "passed": true,
+    "details": "(0.04374158777002557, 0.06328330207311239)"
+  },
+  {
+    "check": "corridor_grouped_0.25 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005355147116872239, 0.000895620680796917)"
+  },
+  {
+    "check": "corridor_grouped_0.25 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005441759092381648, 0.0009085936970416246)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_0.625 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_0.625 surface clearance",
+    "passed": true,
+    "details": "0.1952672489406715"
+  },
+  {
+    "check": "corridor_grouped_0.625 wake boundary",
+    "passed": true,
+    "details": "0.21026724894067145"
+  },
+  {
+    "check": "corridor_grouped_0.625 endpoint overshoot",
+    "passed": true,
+    "details": "0.004395603273828375"
+  },
+  {
+    "check": "corridor_grouped_0.625 stopping bound 0",
+    "passed": true,
+    "details": "(0.038714753646958755, 0.056544446110158166)"
+  },
+  {
+    "check": "corridor_grouped_0.625 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005248016757470886, 0.0008774949616041973)"
+  },
+  {
+    "check": "corridor_grouped_0.625 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005005872695170721, 0.0008328055400286074)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_grouped_1 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "corridor_grouped_1 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "corridor_grouped_1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "corridor_grouped_1 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "corridor_grouped_1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "corridor_grouped_1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "blocked_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "blocked_grouped surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "blocked_grouped wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "blocked_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "blocked_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "blocked_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.017000000000000015, 0.033000000000000015)"
+  },
+  {
+    "check": "T17 blocked outward ends",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retries_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retries_grouped surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "retries_grouped wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "retries_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "retries_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "retries_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "retries_grouped stopping bound 2",
+    "passed": true,
+    "details": "(0.0336815852126926, 0.05009702881794285)"
+  },
+  {
+    "check": "retries_grouped stopping bound 3",
+    "passed": true,
+    "details": "(0.0005345790843431786, 0.0008940373241385637)"
+  },
+  {
+    "check": "retries_grouped stopping bound 4",
+    "passed": true,
+    "details": "(0.03368133202969814, 0.05009670971337617)"
+  },
+  {
+    "check": "retries_grouped stopping bound 5",
+    "passed": true,
+    "details": "(0.000534398597012764, 0.0008937318939692578)"
+  },
+  {
+    "check": "T18 retry limit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "persistent_calm_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "persistent_calm_grouped surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "persistent_calm_grouped wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "persistent_calm_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "persistent_calm_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "persistent_calm_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "T18 deadline no bad restart",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "initial_hazard_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "initial_hazard_grouped surface clearance",
+    "passed": true,
+    "details": "4.638746088859545"
+  },
+  {
+    "check": "initial_hazard_grouped wake boundary",
+    "passed": true,
+    "details": "4.6537460888595445"
+  },
+  {
+    "check": "initial_hazard_grouped endpoint overshoot",
+    "passed": true,
+    "details": "4.4"
+  },
+  {
+    "check": "T25 hazard latched",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T25 clear flag cannot release END",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hazard_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hazard_grouped surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "hazard_grouped wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "hazard_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "hazard_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "T25 hazard latched",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T25 clear flag cannot release END",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_hazard_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_hazard_grouped surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "retreat_hazard_grouped wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "retreat_hazard_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "retreat_hazard_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "retreat_hazard_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.017000000000000015, 0.033000000000000015)"
+  },
+  {
+    "check": "T25 hazard latched",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T25 clear flag cannot release END",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_solitary_6 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_solitary_6 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "sound_solitary_6 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "sound_solitary_6 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "sound_solitary_6 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "sound_solitary_6 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "sound_solitary_6 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T05 sound retreat/retry",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_solitary_12 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "sound_solitary_12 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "sound_solitary_12 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "sound_solitary_12 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "sound_solitary_12 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "sound_solitary_12 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "sound_solitary_12 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T05 sound retreat/retry",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "calm_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "calm_solitary surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "calm_solitary wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "calm_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "calm_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "calm_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "calm_solitary stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T04 and T10 stop retreat retry",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T04 finite positive braking travel",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T10 observation stop reached",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T08 solitary no-neighbor accepted",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "detection_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "detection_solitary surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "detection_solitary wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "detection_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "detection_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "detection_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 detection pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "integrity_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "integrity_solitary surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "integrity_solitary wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "integrity_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "integrity_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "integrity_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 integrity pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "future_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "future_solitary surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "future_solitary wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "future_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "future_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "future_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 future pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "stale_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "stale_solitary surface clearance",
+    "passed": true,
+    "details": "0.1953005977740353"
+  },
+  {
+    "check": "stale_solitary wake boundary",
+    "passed": true,
+    "details": "0.21030059777403526"
+  },
+  {
+    "check": "stale_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004425965615691085"
+  },
+  {
+    "check": "stale_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "stale_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.00045336205652235506, 0.0007514974833696987)"
+  },
+  {
+    "check": "T09/T11 stale pause then resume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 invalid desired motion zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_invalid_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_invalid_solitary surface clearance",
+    "passed": true,
+    "details": "0.19538077295512157"
+  },
+  {
+    "check": "retreat_invalid_solitary wake boundary",
+    "passed": true,
+    "details": "0.21038077295512153"
+  },
+  {
+    "check": "retreat_invalid_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004498962148552499"
+  },
+  {
+    "check": "retreat_invalid_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "retreat_invalid_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.017000000000000015, 0.033000000000000015)"
+  },
+  {
+    "check": "retreat_invalid_solitary stopping bound 2",
+    "passed": true,
+    "details": "(0.0005252676307248016, 0.0008782831480887344)"
+  },
+  {
+    "check": "retreat_invalid_solitary stopping bound 3",
+    "passed": true,
+    "details": "(0.00046082568098138044, 0.0007639985453257849)"
+  },
+  {
+    "check": "T11 retreat pause retains commitment",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T11 no invalid outward command",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hold_interruption_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hold_interruption_solitary surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "hold_interruption_solitary wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "hold_interruption_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "hold_interruption_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "hold_interruption_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.0005326369864686598, 0.0008907509307942737)"
+  },
+  {
+    "check": "hold_interruption_solitary stopping bound 2",
+    "passed": true,
+    "details": "(0.0004607017076587727, 0.0007637908642540935)"
+  },
+  {
+    "check": "T12 hold interrupted and repeated",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "early_clear_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "early_clear_solitary surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "early_clear_solitary wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "early_clear_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "early_clear_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "early_clear_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "early_clear_solitary stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T13 retreat finishes after early clear",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_solitary_2 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_solitary_2 surface clearance",
+    "passed": true,
+    "details": "0.19537702825865289"
+  },
+  {
+    "check": "observe_solitary_2 wake boundary",
+    "passed": true,
+    "details": "0.21037702825865284"
+  },
+  {
+    "check": "observe_solitary_2 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495552700618299"
+  },
+  {
+    "check": "observe_solitary_2 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "observe_solitary_2 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005461518827325484, 0.0009136275204703837)"
+  },
+  {
+    "check": "observe_solitary_2 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046047708724383796, 0.0007634145813368865)"
+  },
+  {
+    "check": "T14 observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_solitary_3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_solitary_3 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "observe_solitary_3 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "observe_solitary_3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "observe_solitary_3 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "observe_solitary_3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "observe_solitary_3 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T14 observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_solitary_5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "observe_solitary_5 surface clearance",
+    "passed": true,
+    "details": "0.19537772139552578"
+  },
+  {
+    "check": "observe_solitary_5 wake boundary",
+    "passed": true,
+    "details": "0.21037772139552574"
+  },
+  {
+    "check": "observe_solitary_5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004496183783265106"
+  },
+  {
+    "check": "observe_solitary_5 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "observe_solitary_5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005420540718823474, 0.0009066886786931921)"
+  },
+  {
+    "check": "observe_solitary_5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0004605416113856453, 0.0007635226714455373)"
+  },
+  {
+    "check": "T14 observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T14 farther observation longer encounter",
+    "passed": true,
+    "details": "[98.60000000000001, 121.10000000000001, 166.10000000000002]"
+  },
+  {
+    "check": "already_far_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "already_far_solitary surface clearance",
+    "passed": true,
+    "details": "0.19529974839865027"
+  },
+  {
+    "check": "already_far_solitary wake boundary",
+    "passed": true,
+    "details": "0.21029974839865023"
+  },
+  {
+    "check": "already_far_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.004425192300600456"
+  },
+  {
+    "check": "already_far_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.0321017337276146, 0.04812542618122449)"
+  },
+  {
+    "check": "already_far_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.0004532829856034315, 0.0007513650673966771)"
+  },
+  {
+    "check": "T15 no inward move to observation point",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_0 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_0 surface clearance",
+    "passed": true,
+    "details": "0.19528796098492263"
+  },
+  {
+    "check": "corridor_solitary_0 wake boundary",
+    "passed": true,
+    "details": "0.21028796098492258"
+  },
+  {
+    "check": "corridor_solitary_0 endpoint overshoot",
+    "passed": true,
+    "details": "0.004414460453209035"
+  },
+  {
+    "check": "corridor_solitary_0 stopping bound 0",
+    "passed": true,
+    "details": "(0.04741617363355466, 0.0679414477654317)"
+  },
+  {
+    "check": "corridor_solitary_0 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005436015895434743, 0.0009093087654070112)"
+  },
+  {
+    "check": "corridor_solitary_0 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005909768358811629, 0.0009895271002916448)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_0.25 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_0.25 surface clearance",
+    "passed": true,
+    "details": "0.1951927824015265"
+  },
+  {
+    "check": "corridor_solitary_0.25 wake boundary",
+    "passed": true,
+    "details": "0.21019278240152645"
+  },
+  {
+    "check": "corridor_solitary_0.25 endpoint overshoot",
+    "passed": true,
+    "details": "0.00432780658077736"
+  },
+  {
+    "check": "corridor_solitary_0.25 stopping bound 0",
+    "passed": true,
+    "details": "(0.04374158777002557, 0.06328330207311239)"
+  },
+  {
+    "check": "corridor_solitary_0.25 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005355147116872239, 0.000895620680796917)"
+  },
+  {
+    "check": "corridor_solitary_0.25 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005441759092381648, 0.0009085936970416246)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_0.625 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_0.625 surface clearance",
+    "passed": true,
+    "details": "0.1952672489406715"
+  },
+  {
+    "check": "corridor_solitary_0.625 wake boundary",
+    "passed": true,
+    "details": "0.21026724894067145"
+  },
+  {
+    "check": "corridor_solitary_0.625 endpoint overshoot",
+    "passed": true,
+    "details": "0.004395603273828375"
+  },
+  {
+    "check": "corridor_solitary_0.625 stopping bound 0",
+    "passed": true,
+    "details": "(0.038714753646958755, 0.056544446110158166)"
+  },
+  {
+    "check": "corridor_solitary_0.625 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005248016757470886, 0.0008774949616041973)"
+  },
+  {
+    "check": "corridor_solitary_0.625 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005005872695170721, 0.0008328055400286074)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corridor_solitary_1 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "corridor_solitary_1 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "corridor_solitary_1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "corridor_solitary_1 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "corridor_solitary_1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "corridor_solitary_1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T16 fixed corridor and direction",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "blocked_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "blocked_solitary surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "blocked_solitary wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "blocked_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "blocked_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "blocked_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.017000000000000015, 0.033000000000000015)"
+  },
+  {
+    "check": "T17 blocked outward ends",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retries_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retries_solitary surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "retries_solitary wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "retries_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "retries_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "retries_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "retries_solitary stopping bound 2",
+    "passed": true,
+    "details": "(0.0336815852126926, 0.05009702881794285)"
+  },
+  {
+    "check": "retries_solitary stopping bound 3",
+    "passed": true,
+    "details": "(0.0005345790843431786, 0.0008940373241385637)"
+  },
+  {
+    "check": "retries_solitary stopping bound 4",
+    "passed": true,
+    "details": "(0.03368133202969814, 0.05009670971337617)"
+  },
+  {
+    "check": "retries_solitary stopping bound 5",
+    "passed": true,
+    "details": "(0.000534398597012764, 0.0008937318939692578)"
+  },
+  {
+    "check": "T18 retry limit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "persistent_calm_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "persistent_calm_solitary surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "persistent_calm_solitary wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "persistent_calm_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "persistent_calm_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "persistent_calm_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "T18 deadline no bad restart",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "initial_hazard_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "initial_hazard_solitary surface clearance",
+    "passed": true,
+    "details": "4.638746088859545"
+  },
+  {
+    "check": "initial_hazard_solitary wake boundary",
+    "passed": true,
+    "details": "4.6537460888595445"
+  },
+  {
+    "check": "initial_hazard_solitary endpoint overshoot",
+    "passed": true,
+    "details": "4.4"
+  },
+  {
+    "check": "T25 hazard latched",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T25 clear flag cannot release END",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hazard_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "hazard_solitary surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "hazard_solitary wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "hazard_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "hazard_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "T25 hazard latched",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T25 clear flag cannot release END",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_hazard_solitary acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "retreat_hazard_solitary surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "retreat_hazard_solitary wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "retreat_hazard_solitary endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "retreat_hazard_solitary stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "retreat_hazard_solitary stopping bound 1",
+    "passed": true,
+    "details": "(0.017000000000000015, 0.033000000000000015)"
+  },
+  {
+    "check": "T25 hazard latched",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T25 clear flag cannot release END",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "neighbor_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "neighbor_grouped surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "neighbor_grouped wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "neighbor_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "neighbor_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "neighbor_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "neighbor_grouped stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "T06 neighbor loss magnitude",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "absence_grouped acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "absence_grouped surface clearance",
+    "passed": true,
+    "details": "0.5720739751013979"
+  },
+  {
+    "check": "absence_grouped wake boundary",
+    "passed": true,
+    "details": "0.587073975101398"
+  },
+  {
+    "check": "absence_grouped endpoint overshoot",
+    "passed": true,
+    "details": "0.3601906869524967"
+  },
+  {
+    "check": "absence_grouped stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "absence_grouped stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "T07 frozen grouped absence",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T19 exact boundary",
+    "passed": true,
+    "details": "(0.07999999000000002, False)"
+  },
+  {
+    "check": "T19 exact boundary",
+    "passed": true,
+    "details": "(0.08000000000000002, True)"
+  },
+  {
+    "check": "T19 exact boundary",
+    "passed": true,
+    "details": "(0.08000001000000001, True)"
+  },
+  {
+    "check": "T19 additive adverse changes",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T20 noncompensating rule arithmetic",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "opposing_guarded acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "opposing_guarded surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "opposing_guarded wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "opposing_guarded endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "opposing_guarded stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "opposing_guarded stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "opposing_guarded stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "opposing_aggregate acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "opposing_aggregate surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "opposing_aggregate wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "opposing_aggregate endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "opposing_aggregate stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T20 full trajectories separate",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "within_context_offset acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "within_context_offset surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "within_context_offset wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "within_context_offset endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "within_context_offset stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T21 context factors still combine",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19571429680781083"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21071429680781079"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004802642775741828"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.00296731090484037, 0.006047910031515927)"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00015360612447423705, 0.0003145254357472929)"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00013265454544775235, 0.00027064054511412436)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.3 surface clearance",
+    "passed": true,
+    "details": "0.1955385029932264"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21053850299322635"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004642574814263889"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.006257378926476376, 0.009512782571135579)"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00036817171663416914, 0.000544181844834885)"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.00031529766224347444, 0.00046299781388355044)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19533589947681862"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.5 wake boundary",
+    "passed": true,
+    "details": "0.21033589947681858"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004458106284429775"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.009692450568509314, 0.013262573909750967)"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005923320965735002, 0.0007948329549327645)"
+  },
+  {
+    "check": "corner_False_0.05_0.1_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005038159428827349, 0.0006684821507015983)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.1 surface clearance",
+    "passed": true,
+    "details": "0.1957149254852384"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21071492548523835"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004803215229723823"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.002385503393201205, 0.005422297101170705)"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00015224095835852935, 0.00030914510684436656)"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.000132670330158291, 0.0002687390199465923)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19553915380540599"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21053915380540594"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004643167391125358"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.005671568473809341, 0.008883979141556909)"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00036468414153745243, 0.0005364131817070102)"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0003153378360364334, 0.0004611158744745787)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.5 surface clearance",
+    "passed": true,
+    "details": "0.1953365397131438"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.5 wake boundary",
+    "passed": true,
+    "details": "0.21033653971314376"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004458689195081966"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.009102073204231176, 0.012630118589138076)"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005864688060306378, 0.000784356605768278)"
+  },
+  {
+    "check": "corner_False_0.05_0.2_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005038816993488959, 0.0006666359581906212)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19575797334462175"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.1 wake boundary",
+    "passed": true,
+    "details": "0.2107579733446217"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004842413528247103"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.0024048223140076264, 0.00515349507340414)"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00015295894613531757, 0.00030933337419262736)"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00013375115961178352, 0.0002699613133572028)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.3 surface clearance",
+    "passed": true,
+    "details": "0.1955821962845753"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21058219628457525"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004682358652496665"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.005719180393145673, 0.008644276841096941)"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00036650343632249616, 0.0005378068401217295)"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0003179947711050568, 0.0004640303070868129)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.5 surface clearance",
+    "passed": true,
+    "details": "0.1953796016338315"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.5 wake boundary",
+    "passed": true,
+    "details": "0.21037960163383146"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004497895690808051"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.009181493393943363, 0.012424231639039916)"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005895094281518354, 0.0007871445241458515)"
+  },
+  {
+    "check": "corner_False_0.05_0.4_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005083044005642634, 0.0006715198836887773)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19558227089207048"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21058227089207043"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.00468242658495488"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.00832698005312038, 0.014761594848563908)"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0003161515306602247, 0.0006631357038564728)"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00027204163983995944, 0.0005663932794421009)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.3 surface clearance",
+    "passed": true,
+    "details": "0.195145614462654"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21014561446265395"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004284864209332273"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.015284511235154508, 0.02251440433453272)"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00076833331322268, 0.0011803567543697542)"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0006537623242732771, 0.000989372601788343)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19473117001351525"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.5 wake boundary",
+    "passed": true,
+    "details": "0.2097311700135152"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.003907575117607198"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.023101365747836056, 0.031992888440040494)"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0012800960657455285, 0.0018452404966955575)"
+  },
+  {
+    "check": "corner_False_0.1_0.1_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0010833455130679903, 0.0015132933870673692)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.1 surface clearance",
+    "passed": true,
+    "details": "0.1955804807301451"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21058048073014507"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004680796586957636"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.005982802288292288, 0.012245355556965223)"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0003178111572958997, 0.0006558345163139636)"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0002719471068778345, 0.0005581610110171677)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19514393867827518"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21014393867827513"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004283338562669492"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.012900496343704604, 0.01996622955781932)"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0007721942709379981, 0.0011756825739441298)"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0006535299851602172, 0.0009811026578125976)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19472955916537138"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20972955916537134"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0039061087786358417"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.020655240890254167, 0.029394468887871544)"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0012866481748603498, 0.0018442697905981884)"
+  },
+  {
+    "check": "corner_False_0.1_0.2_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0010829398461675854, 0.0015047036678887105)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19558179376273988"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21058179376273983"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004681992143801383"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.004811110748488057, 0.010987552550942838)"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00031187581575276013, 0.0006381402061701261)"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0002720164441091244, 0.0005542883848324835)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19514524606886208"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21014524606886203"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004284528820793887"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.011708916883441, 0.01869248428093986)"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0007558844720740865, 0.0011454965513134885)"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0006537112483344654, 0.000977418384614885)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19472648835500317"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20972648835500313"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0039033134526780255"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.019432666915650598, 0.02809565176283997)"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0013274142608294959, 0.001897447636289443)"
+  },
+  {
+    "check": "corner_False_0.1_0.4_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0010821665094249422, 0.001499620796732621)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.1 surface clearance",
+    "passed": true,
+    "details": "0.1950592088792369"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21005920887923685"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004206200955312878"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.027113215021722814, 0.040481093275277255)"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0006300396456890844, 0.001384069178885838)"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00054794412505621, 0.0011867180193284844)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19438712466160224"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.3 wake boundary",
+    "passed": true,
+    "details": "0.2093871246616022"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.0035944107958115756"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.044060452954921114, 0.062204607486287714)"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0024203514713443397, 0.008672558304657336)"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0015198735455190793, 0.0024836040463046996)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.5 surface clearance",
+    "passed": true,
+    "details": "0.1924458928480911"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20744589284809106"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.001828053181507694"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.06586185287149882, 0.09603166872276434)"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0025647512568434117, 0.013355402632425045)"
+  },
+  {
+    "check": "corner_False_0.2_0.1_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0033829717899611644, 0.006030093634859583)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19505277782530084"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.1 wake boundary",
+    "passed": true,
+    "details": "0.2100527778253008"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004200346237346775"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.016978467523249496, 0.030315441553662028)"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0006639670715764545, 0.0014174689128284112)"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005471828245835475, 0.0011533566389060885)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19434160454838678"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.3 wake boundary",
+    "passed": true,
+    "details": "0.20934160454838674"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.0035529790232139424"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.033618361017016984, 0.05169694022553699)"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0018338910961266386, 0.0031186206242201572)"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0015024030294720214, 0.002418246157797555)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19222932942098003"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20722932942098"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0016310655032164556"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.054630159727770744, 0.0842421532861009)"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0033561236436474573, 0.021424494574588556)"
+  },
+  {
+    "check": "corner_False_0.2_0.2_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0030182622636942824, 0.005338100511603345)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19504921399742858"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21004921399742854"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004197101796416303"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.012202869732613197, 0.025211756374063476)"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0006718334430111383, 0.0014113601413140648)"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005467609419090858, 0.0011366551163990981)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19433835801800514"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.3 wake boundary",
+    "passed": true,
+    "details": "0.2093383580180051"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.0035500240990120613"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.028467618924056026, 0.04628700130055212)"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0018534029538388452, 0.0031283955734512994)"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0015011569861238527, 0.002398249817678898)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19222706734490924"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.5 wake boundary",
+    "passed": true,
+    "details": "0.2072270673449092"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0016290079732773632"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.049504758058155574, 0.07884962095017037)"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0034387623316907145, 0.023131796160393868)"
+  },
+  {
+    "check": "corner_False_0.2_0.4_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.003014943665229586, 0.005315760559865092)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19571429680781083"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21071429680781079"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004802642775741828"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.00296731090484037, 0.006047910031515927)"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00015360612447423705, 0.0003145254357472929)"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00013265454544775235, 0.00027064054511412436)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.3 surface clearance",
+    "passed": true,
+    "details": "0.1955385029932264"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21053850299322635"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004642574814263889"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.006257378926476376, 0.009512782571135579)"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00036817171663416914, 0.000544181844834885)"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.00031529766224347444, 0.00046299781388355044)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19533589947681862"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.5 wake boundary",
+    "passed": true,
+    "details": "0.21033589947681858"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004458106284429775"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.009692450568509314, 0.013262573909750967)"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005923320965735002, 0.0007948329549327645)"
+  },
+  {
+    "check": "corner_True_0.05_0.1_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005038159428827349, 0.0006684821507015983)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.1 surface clearance",
+    "passed": true,
+    "details": "0.1957149254852384"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21071492548523835"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004803215229723823"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.002385503393201205, 0.005422297101170705)"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00015224095835852935, 0.00030914510684436656)"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.000132670330158291, 0.0002687390199465923)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19553915380540599"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21053915380540594"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004643167391125358"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.005671568473809341, 0.008883979141556909)"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00036468414153745243, 0.0005364131817070102)"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0003153378360364334, 0.0004611158744745787)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.5 surface clearance",
+    "passed": true,
+    "details": "0.1953365397131438"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.5 wake boundary",
+    "passed": true,
+    "details": "0.21033653971314376"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004458689195081966"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.009102073204231176, 0.012630118589138076)"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005864688060306378, 0.000784356605768278)"
+  },
+  {
+    "check": "corner_True_0.05_0.2_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005038816993488959, 0.0006666359581906212)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19575797334462175"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.1 wake boundary",
+    "passed": true,
+    "details": "0.2107579733446217"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004842413528247103"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.0024048223140076264, 0.00515349507340414)"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00015295894613531757, 0.00030933337419262736)"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00013375115961178352, 0.0002699613133572028)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.3 surface clearance",
+    "passed": true,
+    "details": "0.1955821962845753"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21058219628457525"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004682358652496665"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.005719180393145673, 0.008644276841096941)"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00036650343632249616, 0.0005378068401217295)"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0003179947711050568, 0.0004640303070868129)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.5 surface clearance",
+    "passed": true,
+    "details": "0.1953796016338315"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.5 wake boundary",
+    "passed": true,
+    "details": "0.21037960163383146"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.004497895690808051"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.009181493393943363, 0.012424231639039916)"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005895094281518354, 0.0007871445241458515)"
+  },
+  {
+    "check": "corner_True_0.05_0.4_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005083044005642634, 0.0006715198836887773)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19558227089207048"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21058227089207043"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.00468242658495488"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.00832698005312038, 0.014761594848563908)"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0003161515306602247, 0.0006631357038564728)"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00027204163983995944, 0.0005663932794421009)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.3 surface clearance",
+    "passed": true,
+    "details": "0.195145614462654"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21014561446265395"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004284864209332273"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.015284511235154508, 0.02251440433453272)"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.00076833331322268, 0.0011803567543697542)"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0006537623242732771, 0.000989372601788343)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19473117001351525"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.5 wake boundary",
+    "passed": true,
+    "details": "0.2097311700135152"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.003907575117607198"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.023101365747836056, 0.031992888440040494)"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0012800960657455285, 0.0018452404966955575)"
+  },
+  {
+    "check": "corner_True_0.1_0.1_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0010833455130679903, 0.0015132933870673692)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.1 surface clearance",
+    "passed": true,
+    "details": "0.1955804807301451"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21058048073014507"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004680796586957636"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.005982802288292288, 0.012245355556965223)"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0003178111572958997, 0.0006558345163139636)"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0002719471068778345, 0.0005581610110171677)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19514393867827518"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21014393867827513"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004283338562669492"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.012900496343704604, 0.01996622955781932)"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0007721942709379981, 0.0011756825739441298)"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0006535299851602172, 0.0009811026578125976)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19472955916537138"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20972955916537134"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0039061087786358417"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.020655240890254167, 0.029394468887871544)"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0012866481748603498, 0.0018442697905981884)"
+  },
+  {
+    "check": "corner_True_0.1_0.2_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0010829398461675854, 0.0015047036678887105)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19558179376273988"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21058179376273983"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004681992143801383"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.004811110748488057, 0.010987552550942838)"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.00031187581575276013, 0.0006381402061701261)"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0002720164441091244, 0.0005542883848324835)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19514524606886208"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.3 wake boundary",
+    "passed": true,
+    "details": "0.21014524606886203"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.004284528820793887"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.011708916883441, 0.01869248428093986)"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0007558844720740865, 0.0011454965513134885)"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0006537112483344654, 0.000977418384614885)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19472648835500317"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20972648835500313"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0039033134526780255"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.019432666915650598, 0.02809565176283997)"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0013274142608294959, 0.001897447636289443)"
+  },
+  {
+    "check": "corner_True_0.1_0.4_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0010821665094249422, 0.001499620796732621)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.1 surface clearance",
+    "passed": true,
+    "details": "0.1950592088792369"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21005920887923685"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004206200955312878"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.027113215021722814, 0.040481093275277255)"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0006300396456890844, 0.001384069178885838)"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00054794412505621, 0.0011867180193284844)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19438712466160224"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.3 wake boundary",
+    "passed": true,
+    "details": "0.2093871246616022"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.0035944107958115756"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.044060452954921114, 0.062204607486287714)"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0024203514713443397, 0.008672558304657336)"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0015198735455190793, 0.0024836040463046996)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.5 surface clearance",
+    "passed": true,
+    "details": "0.1924458928480911"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20744589284809106"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.001828053181507694"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.06586185287149882, 0.09603166872276434)"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0025647512568434117, 0.013355402632425045)"
+  },
+  {
+    "check": "corner_True_0.2_0.1_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0033829717899611644, 0.006030093634859583)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19505277782530084"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.1 wake boundary",
+    "passed": true,
+    "details": "0.2100527778253008"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004200346237346775"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.016978467523249496, 0.030315441553662028)"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0006639670715764545, 0.0014174689128284112)"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005471828245835475, 0.0011533566389060885)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19434160454838678"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.3 wake boundary",
+    "passed": true,
+    "details": "0.20934160454838674"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.0035529790232139424"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.033618361017016984, 0.05169694022553699)"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0018338910961266386, 0.0031186206242201572)"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0015024030294720214, 0.002418246157797555)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19222932942098003"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.5 wake boundary",
+    "passed": true,
+    "details": "0.20722932942098"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0016310655032164556"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.054630159727770744, 0.0842421532861009)"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0033561236436474573, 0.021424494574588556)"
+  },
+  {
+    "check": "corner_True_0.2_0.2_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.0030182622636942824, 0.005338100511603345)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19504921399742858"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21004921399742854"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004197101796416303"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.012202869732613197, 0.025211756374063476)"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0006718334430111383, 0.0014113601413140648)"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.0005467609419090858, 0.0011366551163990981)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.3 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.3 surface clearance",
+    "passed": true,
+    "details": "0.19433835801800514"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.3 wake boundary",
+    "passed": true,
+    "details": "0.2093383580180051"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.3 endpoint overshoot",
+    "passed": true,
+    "details": "0.0035500240990120613"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.3 stopping bound 0",
+    "passed": true,
+    "details": "(0.028467618924056026, 0.04628700130055212)"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.3 stopping bound 1",
+    "passed": true,
+    "details": "(0.0018534029538388452, 0.0031283955734512994)"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.3 stopping bound 2",
+    "passed": true,
+    "details": "(0.0015011569861238527, 0.002398249817678898)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.5 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.5 surface clearance",
+    "passed": true,
+    "details": "0.19222706734490924"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.5 wake boundary",
+    "passed": true,
+    "details": "0.2072270673449092"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.5 endpoint overshoot",
+    "passed": true,
+    "details": "0.0016290079732773632"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.5 stopping bound 0",
+    "passed": true,
+    "details": "(0.049504758058155574, 0.07884962095017037)"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.5 stopping bound 1",
+    "passed": true,
+    "details": "(0.0034387623316907145, 0.023131796160393868)"
+  },
+  {
+    "check": "corner_True_0.2_0.4_0.5 stopping bound 2",
+    "passed": true,
+    "details": "(0.003014943665229586, 0.005315760559865092)"
+  },
+  {
+    "check": "T22 stop retreat retry",
+    "passed": true,
+    "details": "success"
+  },
+  {
+    "check": "T23 kappa zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T23 kappa zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T23 kappa zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "T23 kappa zero",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "zero_social_weight acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "zero_social_weight surface clearance",
+    "passed": true,
+    "details": "0.19529973576225668"
+  },
+  {
+    "check": "zero_social_weight wake boundary",
+    "passed": true,
+    "details": "0.21029973576225663"
+  },
+  {
+    "check": "zero_social_weight endpoint overshoot",
+    "passed": true,
+    "details": "0.004425180795778472"
+  },
+  {
+    "check": "zero_social_weight stopping bound 0",
+    "passed": true,
+    "details": "(0.00045328180924308903, 0.0007513630974106389)"
+  },
+  {
+    "check": "T23 omitted social term",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "refinement_0.1 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "refinement_0.1 surface clearance",
+    "passed": true,
+    "details": "0.19537749021641926"
+  },
+  {
+    "check": "refinement_0.1 wake boundary",
+    "passed": true,
+    "details": "0.21037749021641922"
+  },
+  {
+    "check": "refinement_0.1 endpoint overshoot",
+    "passed": true,
+    "details": "0.004495973300835732"
+  },
+  {
+    "check": "refinement_0.1 stopping bound 0",
+    "passed": true,
+    "details": "(0.033694076712101895, 0.05011277394036119)"
+  },
+  {
+    "check": "refinement_0.1 stopping bound 1",
+    "passed": true,
+    "details": "(0.0005434328565780966, 0.000909023113484166)"
+  },
+  {
+    "check": "refinement_0.1 stopping bound 2",
+    "passed": true,
+    "details": "(0.00046052009091457347, 0.0007634866205623021)"
+  },
+  {
+    "check": "refinement_0.05 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "refinement_0.05 surface clearance",
+    "passed": true,
+    "details": "0.19544238435468642"
+  },
+  {
+    "check": "refinement_0.05 wake boundary",
+    "passed": true,
+    "details": "0.21044238435468637"
+  },
+  {
+    "check": "refinement_0.05 endpoint overshoot",
+    "passed": true,
+    "details": "0.004555058281768387"
+  },
+  {
+    "check": "refinement_0.05 stopping bound 0",
+    "passed": true,
+    "details": "(0.03362898280833038, 0.041851292843658974)"
+  },
+  {
+    "check": "refinement_0.05 stopping bound 1",
+    "passed": true,
+    "details": "(0.000474431879780024, 0.0006653034814881509)"
+  },
+  {
+    "check": "refinement_0.05 stopping bound 2",
+    "passed": true,
+    "details": "(0.00040904041721057105, 0.0005681739429559502)"
+  },
+  {
+    "check": "refinement_0.025 acceleration",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "refinement_0.025 surface clearance",
+    "passed": true,
+    "details": "0.19551431777261485"
+  },
+  {
+    "check": "refinement_0.025 wake boundary",
+    "passed": true,
+    "details": "0.2105143177726148"
+  },
+  {
+    "check": "refinement_0.025 endpoint overshoot",
+    "passed": true,
+    "details": "0.004620553796054416"
+  },
+  {
+    "check": "refinement_0.025 stopping bound 0",
+    "passed": true,
+    "details": "(0.033596428421084124, 0.0377205044686021)"
+  },
+  {
+    "check": "refinement_0.025 stopping bound 1",
+    "passed": true,
+    "details": "(0.00044627091335813773, 0.0005554531536645799)"
+  },
+  {
+    "check": "refinement_0.025 stopping bound 2",
+    "passed": true,
+    "details": "(0.0003870307886585378, 0.00047679318857663834)"
+  },
+  {
+    "check": "T24 timing convergence",
+    "passed": true,
+    "details": "[121.10000000000001, 121.25, 121.275]"
+  },
+  {
+    "check": "T24 clearance convergence",
+    "passed": true,
+    "details": ""
+  }
+]

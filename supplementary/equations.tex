@@ -1,0 +1,91 @@
+\begin{equation}
+\mathbf r=\mathbf p_d-\mathbf p_a,\qquad d=\|\mathbf r\|,\qquad
+u_s=-\frac{\mathbf r}{d}\cdot(\mathbf v_d-\mathbf v_a),\qquad u=\max(0,u_s).
+\label{eq:relative_geometry}
+\end{equation}
+
+\begin{equation}
+d=\sqrt{\rho^2+h^2},\qquad \theta=\operatorname{atan2}(|h|,\rho).
+\label{eq:approach_geometry}
+\end{equation}
+
+\begin{equation}
+u_{\mathrm{plan}}=\begin{cases}
+0,&e_d\leq0,\\[3pt]
+u_{\max}(1-\kappa f_{\mathrm{front}})\dfrac{e_d}{\ell_{\mathrm{slow}}},&0<e_d<\ell_{\mathrm{slow}},\\[6pt]
+u_{\max}(1-\kappa f_{\mathrm{front}}),&e_d\geq\ell_{\mathrm{slow}}.
+\end{cases}
+\label{eq:planned_closing_speed}
+\end{equation}
+
+\begin{equation}
+u_{\mathrm{cmd}}=\begin{cases}
+u_{\mathrm{plan}},&\text{approach permitted and }e_d>\varepsilon_{\mathrm{arr}},\\[3pt]
+0,&\text{otherwise}.
+\end{cases}
+\label{eq:commanded_closing_speed}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+\widehat L_A(d)&=L_{A,\mathrm{ref}}-20\log_{10}\!\left(\frac{d}{d_{\mathrm{ref}}}\right),\\[4pt]
+p_S&=\begin{cases}
+0,&\widehat L_A\leq L_{\mathrm{lo}},\\[3pt]
+\displaystyle\frac{\widehat L_A-L_{\mathrm{lo}}}{L_{\mathrm{hi}}-L_{\mathrm{lo}}},&L_{\mathrm{lo}}<\widehat L_A<L_{\mathrm{hi}},\\[7pt]
+1,&\widehat L_A\geq L_{\mathrm{hi}},
+\end{cases}\\[5pt]
+\rho&>r_{\mathrm{wake}}+\delta_{\mathrm{wake}}\qquad\text{required for approach}.
+\end{aligned}
+\label{eq:exposure_proxies}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+G&=\begin{cases}
+0, & \text{solitary at encounter start},\\[3pt]
+0, & \text{initially grouped, }d_{NN}\leq d_{NN,0},\\[3pt]
+\displaystyle\frac{d_{NN}-d_{NN,0}}{\ell_G}, & \text{initially grouped, }d_{NN,0}<d_{NN}<d_{NN,0}+\ell_G,\\[7pt]
+1, & \text{initially grouped, }d_{NN}\geq d_{NN,0}+\ell_G,\\[3pt]
+1, & \text{initially grouped, companions confirmed absent}.
+\end{cases}\\[4pt]
+B&=\beta_H H+\beta_O O+\beta_K K-\beta_G G.
+\end{aligned}
+\label{eq:context}
+\end{equation}
+
+\begin{equation}
+s_C=w_0-w_S p_S+w_B B,
+\qquad C=\frac{1}{1+\exp(-s_C)}.
+\label{eq:score}
+\end{equation}
+
+\begin{equation}
+\rho_w=\sqrt{d_w^2-h^2}.
+\label{eq:working_position}
+\end{equation}
+
+\begin{equation}
+s_C=1-p_S-0.25G.
+\label{eq:effective_score}
+\end{equation}
+
+\begin{equation}
+D_k=\max\{0,w_S\Delta p_{S,k}\}+\max\{0,-w_B\Delta B_k\}.
+\label{eq:adverse_change}
+\end{equation}
+
+\begin{equation}
+u_{\mathrm{ret}}=-u_{\max}\min\!\left(1,\frac{\max(0,e_r)}{\ell_{\mathrm{slow}}}\right).
+\label{eq:retreat_speed}
+\end{equation}
+
+\begin{equation}
+\rho-R_{\mathrm{rot}}-\delta_p-\delta_o\geq m,\qquad
+\rho>r_{\mathrm{wake}}+\delta_{\mathrm{wake}},
+\label{eq:physical_bounds}
+\end{equation}
+
+\begin{equation}
+J_S=\int_0^{t_f}p_S(t)\,dt,
+\label{eq:proxy_time}
+\end{equation}

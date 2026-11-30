@@ -1,0 +1,9 @@
+{
+  "test_families": 25,
+  "simulation_cases": 136,
+  "checks": 1048,
+  "passed": 1048,
+  "failed": 0,
+  "failures": [],
+  "saved_traces": 51
+}

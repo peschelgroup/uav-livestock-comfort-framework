@@ -1,0 +1,217 @@
+{
+  "configurations": 8192,
+  "trajectory_cases": 40960,
+  "score_cases": 65536,
+  "seeds": [
+    271828,
+    314159
+  ],
+  "ranges": {
+    "cap": [
+      0.05,
+      0.2
+    ],
+    "slow": [
+      0.1,
+      1.0
+    ],
+    "kappa": [
+      0.0,
+      0.5
+    ],
+    "brake": [
+      0.1,
+      0.4
+    ],
+    "delay": [
+      0.0,
+      0.5
+    ],
+    "error": [
+      0.0,
+      0.03
+    ],
+    "extra": [
+      0.0,
+      0.02
+    ],
+    "transfer": [
+      0.0,
+      0.1
+    ],
+    "H": [
+      1.0,
+      10.0
+    ],
+    "beta_h": [
+      0.0,
+      0.1
+    ],
+    "beta_o": [
+      -0.5,
+      0.5
+    ],
+    "beta_k": [
+      -1.0,
+      0.0
+    ],
+    "beta_g": [
+      0.0,
+      1.0
+    ],
+    "ell_g": [
+      2.0,
+      10.0
+    ],
+    "neighbor": [
+      1.0,
+      20.0
+    ],
+    "level_ref": [
+      53.7,
+      65.7
+    ]
+  },
+  "endpoint_m": 0.6,
+  "groups": [
+    {
+      "solitary": false,
+      "scenario": "absence",
+      "total": 8192,
+      "admitted": 8192,
+      "completed": 655,
+      "retreated": 7537,
+      "completion_quantiles": [
+        28.200000000000003,
+        37.0,
+        75.0,
+        160.99,
+        287.5
+      ],
+      "endpoint_score_quantiles": [
+        0.5317513948688719,
+        0.5523607644272577,
+        0.6103608118053663,
+        0.7293355313560911,
+        0.7872078021348309
+      ],
+      "reasons": {
+        "deadline": 7537,
+        "success": 655
+      }
+    },
+    {
+      "solitary": false,
+      "scenario": "calm",
+      "total": 8192,
+      "admitted": 8192,
+      "completed": 8192,
+      "retreated": 8192,
+      "completion_quantiles": [
+        52.1,
+        72.0,
+        131.5,
+        297.37999999999994,
+        529.4
+      ],
+      "endpoint_score_quantiles": [
+        0.5317513948688719,
+        0.5523607644272577,
+        0.6103608118053663,
+        0.7293355313560911,
+        0.7872078021348309
+      ],
+      "reasons": {
+        "success": 8192
+      }
+    },
+    {
+      "solitary": false,
+      "scenario": "nominal",
+      "total": 8192,
+      "admitted": 8192,
+      "completed": 8192,
+      "retreated": 0,
+      "completion_quantiles": [
+        26.900000000000002,
+        38.5,
+        74.0,
+        170.9,
+        323.5
+      ],
+      "endpoint_score_quantiles": [
+        0.5317513948688719,
+        0.5523607644272577,
+        0.6103608118053663,
+        0.7293355313560911,
+        0.7872078021348309
+      ],
+      "reasons": {
+        "success": 8192
+      }
+    },
+    {
+      "solitary": true,
+      "scenario": "calm",
+      "total": 8192,
+      "admitted": 8192,
+      "completed": 8192,
+      "retreated": 8192,
+      "completion_quantiles": [
+        52.1,
+        72.0,
+        131.5,
+        297.37999999999994,
+        529.4
+      ],
+      "endpoint_score_quantiles": [
+        0.5317513948688719,
+        0.5523607644272577,
+        0.6103608118053663,
+        0.7293355313560911,
+        0.7872078021348309
+      ],
+      "reasons": {
+        "success": 8192
+      }
+    },
+    {
+      "solitary": true,
+      "scenario": "nominal",
+      "total": 8192,
+      "admitted": 8192,
+      "completed": 8192,
+      "retreated": 0,
+      "completion_quantiles": [
+        26.900000000000002,
+        38.5,
+        74.0,
+        170.9,
+        323.5
+      ],
+      "endpoint_score_quantiles": [
+        0.5317513948688719,
+        0.5523607644272577,
+        0.6103608118053663,
+        0.7293355313560911,
+        0.7872078021348309
+      ],
+      "reasons": {
+        "success": 8192
+      }
+    }
+  ],
+  "physical_checks_pass": true,
+  "matched_motion_equal": true,
+  "minimum_configured_surface_gap_m": 0.20097101391449596,
+  "minimum_configured_wake_gap_m": 0.11543560573178574,
+  "score_strata_range": [
+    0.21122327849941216,
+    0.8501050552565829
+  ],
+  "block_retreat95": [
+    295.05,
+    300.82500000000005
+  ],
+  "elapsed_s": 186.78780484199524
+}

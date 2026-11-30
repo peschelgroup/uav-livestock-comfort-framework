@@ -1,0 +1,16 @@
+{
+  "feasible": true,
+  "success": true,
+  "reason": true,
+  "retreat_count": true,
+  "completion_s": true,
+  "endpoint_score": true,
+  "B": true,
+  "G": true,
+  "max_D": true,
+  "physical_checks": true,
+  "parameter_design": true,
+  "score_strata": true,
+  "structured_summary": true,
+  "structured_records": true
+}
